@@ -62,6 +62,7 @@
 	<div class="card-bottom border-top">
 		<div class="m-2">
 			<button class="btn btn-outline-dark" onclick="window.history.back()"><i class="fa-solid fa-up-left mr-1"></i> Back</button>
+			<button class="btn btn-outline-dark" onclick="fn.app.counting.export_excel(<?php echo $counting['id'];?>)"><i class="fa-solid fa-file-excel mr-1"></i> Export Excel</button>
 		</div>
 	</div>
 </div>

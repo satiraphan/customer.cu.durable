@@ -13,6 +13,8 @@ var modules = {
 		select_user : fn.noaccess,
 		save_manage : fn.noaccess,
 		start : fn.noaccess,
-		report : fn.noaccess
+		report : fn.noaccess,
+		export_excel : fn.noaccess
+		
 };
 $.extend(fn.app,{counting:modules});
